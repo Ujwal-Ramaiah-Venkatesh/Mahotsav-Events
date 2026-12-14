@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    background-color: #FAF8FB;
+    color: #19131D;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Progressive viewport fit for sticky header + mobile bottom bar */
+.hero-viewport {
+  min-height: calc(100vh - 132px);
+  min-height: calc(100svh - 132px);
+  min-height: calc(100dvh - 132px);
+}
+@media (min-width: 768px) {
+  .hero-viewport {
+    min-height: calc(100vh - 76px);
+    min-height: calc(100svh - 76px);
+    min-height: calc(100dvh - 76px);
+  }
+}
+
+/* Clean horizontal swipe strip without ugly scrollbars on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth architectural button hover arrow glide */
+.btn-luxury:hover .btn-arrow {
+  transform: translateX(4px);
+}
+.btn-arrow {
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}

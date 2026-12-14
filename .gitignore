@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+*.log
+*.tsbuildinfo
+Mahotsav Images/
+Photo and vedio/
+logo.jpg
+scripts/
